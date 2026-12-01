@@ -1,33 +1,44 @@
 {
- "updated": "2026-12-01 06:29",
+ "updated": "2026-12-01 19:55",
  "alerts": {
   "도쿄 1월": {
    "searched": 34,
    "pending": 0,
    "errors": 0,
    "cheapest": {
-    "dep": "2027-01-02",
-    "ret": "2027-01-05",
-    "price": 393700,
-    "total": 787400,
-    "airlines": "에어프레미아",
-    "detail": "ICN 08:45 → NRT 11:20 · 직항 · 비행 2시간 35분",
-    "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDIoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTA1KABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
+    "dep": "2026-12-29",
+    "ret": "2027-01-01",
+    "price": 379200,
+    "total": 758400,
+    "airlines": "진에어",
+    "detail": "ICN 08:15 → NRT 10:45 · 직항 · 비행 2시간 30분",
+    "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMjkoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTAxKABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
    },
-   "found": []
+   "found": [
+    {
+     "dep": "2026-12-29",
+     "ret": "2027-01-01",
+     "price": 379200,
+     "total": 758400,
+     "airlines": "진에어",
+     "detail": "ICN 08:15 → NRT 10:45 · 직항 · 비행 2시간 30분",
+     "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMjkoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTAxKABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW",
+     "naver": "https://flight.naver.com/flights/international/ICN-NRT-20261229/NRT-ICN-20270101?adult=2&fareType=Y"
+    }
+   ]
   },
   "오사카": {
    "searched": 29,
    "pending": 0,
-   "errors": 2,
+   "errors": 1,
    "cheapest": {
-    "dep": "2027-01-02",
-    "ret": "2027-01-05",
-    "price": 342700,
-    "total": 685400,
+    "dep": "2027-01-04",
+    "ret": "2027-01-07",
+    "price": 352700,
+    "total": 705400,
     "airlines": "에어서울",
     "detail": "ICN 07:15 → KIX 09:05 · 직항 · 비행 1시간 50분",
-    "link": "https://www.google.com/travel/flights/search?tfs=Gh4SCjIwMjctMDEtMDJAB0gMagUSA0lDTnIFEgNLSVgaHhIKMjAyNy0wMS0wNUAOSBNqBRIDS0lYcgUSA0lDTkICAQFIAWoEEAAYAYgBAZgBAQ==&hl=ko&curr=KRW"
+    "link": "https://www.google.com/travel/flights/search?tfs=Gh4SCjIwMjctMDEtMDRAB0gMagUSA0lDTnIFEgNLSVgaHhIKMjAyNy0wMS0wN0AOSBNqBRIDS0lYcgUSA0lDTkICAQFIAWoEEAAYAYgBAZgBAQ==&hl=ko&curr=KRW"
    },
    "found": []
   }
