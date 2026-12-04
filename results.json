@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 02:01",
+ "updated": "2026-12-05 08:57",
  "alerts": {
   "도쿄 1월": {
    "searched": 34,
@@ -8,10 +8,10 @@
    "cheapest": {
     "dep": "2027-01-02",
     "ret": "2027-01-05",
-    "price": 383700,
-    "total": 767400,
-    "airlines": "에어프레미아",
-    "detail": "ICN 08:45 → NRT 11:20 · 직항 · 비행 2시간 35분",
+    "price": 392000,
+    "total": 784000,
+    "airlines": "에어서울",
+    "detail": "ICN 08:10 → NRT 10:25 · 직항 · 비행 2시간 15분",
     "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDIoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTA1KABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
    },
    "found": []
@@ -19,7 +19,7 @@
   "오사카": {
    "searched": 29,
    "pending": 0,
-   "errors": 1,
+   "errors": 2,
    "cheapest": {
     "dep": "2027-01-03",
     "ret": "2027-01-06",
