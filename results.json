@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-10 15:54",
+ "updated": "2026-12-11 09:10",
  "alerts": {
   "도쿄 1월": {
    "searched": 34,
    "pending": 0,
-   "errors": 1,
+   "errors": 11,
    "cheapest": {
-    "dep": "2027-01-03",
-    "ret": "2027-01-06",
-    "price": 402800,
-    "total": 805600,
-    "airlines": "에어서울",
-    "detail": "ICN 09:20 → NRT 11:50 · 직항 · 비행 2시간 30분",
-    "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDMoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTA2KABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
+    "dep": "2027-01-02",
+    "ret": "2027-01-05",
+    "price": 381800,
+    "total": 763600,
+    "airlines": "진에어",
+    "detail": "ICN 07:30 → NRT 09:55 · 직항 · 비행 2시간 25분",
+    "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDIoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTA1KABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
    },
    "found": []
   },
   "오사카": {
    "searched": 29,
    "pending": 0,
-   "errors": 3,
+   "errors": 6,
    "cheapest": {
-    "dep": "2027-01-24",
-    "ret": "2027-01-27",
-    "price": 406800,
-    "total": 813600,
+    "dep": "2027-01-04",
+    "ret": "2027-01-07",
+    "price": 423000,
+    "total": 846000,
     "airlines": "제주항공",
-    "detail": "ICN 09:10 → KIX 11:00 · 직항 · 비행 1시간 50분",
-    "link": "https://www.google.com/travel/flights/search?tfs=Gh4SCjIwMjctMDEtMjRAB0gMagUSA0lDTnIFEgNLSVgaHhIKMjAyNy0wMS0yN0AOSBNqBRIDS0lYcgUSA0lDTkICAQFIAWoEEAAYAYgBAZgBAQ==&hl=ko&curr=KRW"
+    "detail": "ICN 07:00 → KIX 08:50 · 직항 · 비행 1시간 50분",
+    "link": "https://www.google.com/travel/flights/search?tfs=Gh4SCjIwMjctMDEtMDRAB0gMagUSA0lDTnIFEgNLSVgaHhIKMjAyNy0wMS0wN0AOSBNqBRIDS0lYcgUSA0lDTkICAQFIAWoEEAAYAYgBAZgBAQ==&hl=ko&curr=KRW"
    },
    "found": []
   }
