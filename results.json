@@ -1,41 +1,30 @@
 {
- "updated": "2026-12-12 16:45",
+ "updated": "2026-12-13 09:07",
  "alerts": {
   "도쿄 1월": {
    "searched": 34,
    "pending": 0,
-   "errors": 12,
+   "errors": 5,
    "cheapest": {
-    "dep": "2027-01-02",
-    "ret": "2027-01-05",
-    "price": 374000,
-    "total": 748000,
+    "dep": "2027-01-23",
+    "ret": "2027-01-26",
+    "price": 409000,
+    "total": 818000,
     "airlines": "제주항공",
-    "detail": "ICN 07:15 → NRT 09:40 · 직항 · 비행 2시간 25분",
-    "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDIoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTA1KABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
+    "detail": "ICN 10:25 → NRT 12:50 · 직항 · 비행 2시간 25분",
+    "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMjMoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTI2KABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
    },
-   "found": [
-    {
-     "dep": "2027-01-02",
-     "ret": "2027-01-05",
-     "price": 374000,
-     "total": 748000,
-     "airlines": "제주항공",
-     "detail": "ICN 07:15 → NRT 09:40 · 직항 · 비행 2시간 25분",
-     "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDIoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTA1KABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW",
-     "naver": "https://flight.naver.com/flights/international/ICN-NRT-20270102/NRT-ICN-20270105?adult=2&fareType=Y"
-    }
-   ]
+   "found": []
   },
   "오사카": {
    "searched": 29,
    "pending": 0,
-   "errors": 7,
+   "errors": 11,
    "cheapest": {
     "dep": "2027-01-02",
     "ret": "2027-01-05",
-    "price": 372100,
-    "total": 744200,
+    "price": 387100,
+    "total": 774200,
     "airlines": "에어서울",
     "detail": "ICN 07:15 → KIX 09:05 · 직항 · 비행 1시간 50분",
     "link": "https://www.google.com/travel/flights/search?tfs=Gh4SCjIwMjctMDEtMDJAB0gMagUSA0lDTnIFEgNLSVgaHhIKMjAyNy0wMS0wNUAOSBNqBRIDS0lYcgUSA0lDTkICAQFIAWoEEAAYAYgBAZgBAQ==&hl=ko&curr=KRW"
