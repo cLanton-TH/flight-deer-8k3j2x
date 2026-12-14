@@ -1,33 +1,44 @@
 {
- "updated": "2026-12-13 22:27",
+ "updated": "2026-12-14 14:05",
  "alerts": {
   "도쿄 1월": {
    "searched": 34,
    "pending": 0,
-   "errors": 13,
+   "errors": 14,
    "cheapest": {
-    "dep": "2027-01-01",
-    "ret": "2027-01-04",
-    "price": 433000,
-    "total": 866000,
-    "airlines": "제주항공",
-    "detail": "ICN 10:25 → NRT 12:50 · 직항 · 비행 2시간 25분",
-    "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDEoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTA0KABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
+    "dep": "2027-01-27",
+    "ret": "2027-01-30",
+    "price": 370300,
+    "total": 740600,
+    "airlines": "에어프레미아",
+    "detail": "ICN 08:45 → NRT 11:20 · 직항 · 비행 2시간 35분",
+    "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMjcoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTMwKABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
    },
-   "found": []
+   "found": [
+    {
+     "dep": "2027-01-27",
+     "ret": "2027-01-30",
+     "price": 370300,
+     "total": 740600,
+     "airlines": "에어프레미아",
+     "detail": "ICN 08:45 → NRT 11:20 · 직항 · 비행 2시간 35분",
+     "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMjcoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTMwKABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW",
+     "naver": "https://flight.naver.com/flights/international/ICN-NRT-20270127/NRT-ICN-20270130?adult=2&fareType=Y"
+    }
+   ]
   },
   "오사카": {
    "searched": 29,
    "pending": 0,
-   "errors": 7,
+   "errors": 10,
    "cheapest": {
-    "dep": "2027-01-04",
-    "ret": "2027-01-07",
-    "price": 422900,
-    "total": 845800,
-    "airlines": "제주항공",
-    "detail": "ICN 07:00 → KIX 08:50 · 직항 · 비행 1시간 50분",
-    "link": "https://www.google.com/travel/flights/search?tfs=Gh4SCjIwMjctMDEtMDRAB0gMagUSA0lDTnIFEgNLSVgaHhIKMjAyNy0wMS0wN0AOSBNqBRIDS0lYcgUSA0lDTkICAQFIAWoEEAAYAYgBAZgBAQ==&hl=ko&curr=KRW"
+    "dep": "2027-01-02",
+    "ret": "2027-01-05",
+    "price": 366600,
+    "total": 733200,
+    "airlines": "에어부산",
+    "detail": "ICN 12:40 → KIX 14:40 · 직항 · 비행 2시간 0분",
+    "link": "https://www.google.com/travel/flights/search?tfs=Gh4SCjIwMjctMDEtMDJAB0gMagUSA0lDTnIFEgNLSVgaHhIKMjAyNy0wMS0wNUAOSBNqBRIDS0lYcgUSA0lDTkICAQFIAWoEEAAYAYgBAZgBAQ==&hl=ko&curr=KRW"
    },
    "found": []
   }
