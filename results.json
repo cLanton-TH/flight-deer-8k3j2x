@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17 09:58",
+ "updated": "2026-12-17 16:19",
  "alerts": {
   "도쿄 1월": {
    "searched": 34,
    "pending": 0,
-   "errors": 33,
+   "errors": 34,
    "cheapest": null,
    "found": []
   },
@@ -12,15 +12,7 @@
    "searched": 29,
    "pending": 0,
    "errors": 28,
-   "cheapest": {
-    "dep": "2027-01-28",
-    "ret": "2027-01-31",
-    "price": 518100,
-    "total": 1036200,
-    "airlines": "에어서울",
-    "detail": "ICN 07:15 → KIX 09:05 · 직항 · 비행 1시간 50분",
-    "link": "https://www.google.com/travel/flights/search?tfs=Gh4SCjIwMjctMDEtMjhAB0gMagUSA0lDTnIFEgNLSVgaHhIKMjAyNy0wMS0zMUAOSBNqBRIDS0lYcgUSA0lDTkICAQFIAWoEEAAYAYgBAZgBAQ==&hl=ko&curr=KRW"
-   },
+   "cheapest": null,
    "found": []
   }
  }
