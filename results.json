@@ -1,11 +1,19 @@
 {
- "updated": "2026-12-18 08:39",
+ "updated": "2026-12-18 14:20",
  "alerts": {
   "도쿄 1월": {
    "searched": 34,
    "pending": 0,
-   "errors": 34,
-   "cheapest": null,
+   "errors": 31,
+   "cheapest": {
+    "dep": "2026-12-29",
+    "ret": "2027-01-01",
+    "price": 452600,
+    "total": 905200,
+    "airlines": "에어서울",
+    "detail": "ICN 12:40 → NRT 15:25 · 직항 · 비행 2시간 45분",
+    "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjYtMTItMjkoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTAxKABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
+   },
    "found": []
   },
   "오사카": {
