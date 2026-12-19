@@ -1,18 +1,34 @@
 {
- "updated": "2026-12-19 21:24",
+ "updated": "2026-12-20 02:39",
  "alerts": {
   "도쿄 1월": {
    "searched": 34,
    "pending": 0,
-   "errors": 32,
-   "cheapest": null,
+   "errors": 29,
+   "cheapest": {
+    "dep": "2027-01-02",
+    "ret": "2027-01-05",
+    "price": 394600,
+    "total": 789200,
+    "airlines": "Trinity Airways",
+    "detail": "ICN 10:20 → NRT 12:50 · 직항 · 비행 2시간 30분",
+    "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDIoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTA1KABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
+   },
    "found": []
   },
   "오사카": {
    "searched": 29,
    "pending": 0,
-   "errors": 29,
-   "cheapest": null,
+   "errors": 23,
+   "cheapest": {
+    "dep": "2027-01-05",
+    "ret": "2027-01-08",
+    "price": 417700,
+    "total": 835400,
+    "airlines": "에어서울",
+    "detail": "ICN 07:15 → KIX 09:05 · 직항 · 비행 1시간 50분",
+    "link": "https://www.google.com/travel/flights/search?tfs=Gh4SCjIwMjctMDEtMDVAB0gMagUSA0lDTnIFEgNLSVgaHhIKMjAyNy0wMS0wOEAOSBNqBRIDS0lYcgUSA0lDTkICAQFIAWoEEAAYAYgBAZgBAQ==&hl=ko&curr=KRW"
+   },
    "found": []
   }
  }
