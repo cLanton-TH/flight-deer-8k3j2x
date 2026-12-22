@@ -1,26 +1,34 @@
 {
- "updated": "2026-12-22 12:57",
+ "updated": "2026-12-22 20:35",
  "alerts": {
   "도쿄 1월": {
    "searched": 34,
    "pending": 0,
-   "errors": 32,
+   "errors": 29,
    "cheapest": {
-    "dep": "2027-01-12",
-    "ret": "2027-01-15",
-    "price": 492900,
-    "total": 985800,
-    "airlines": "에어프레미아",
-    "detail": "ICN 08:45 → NRT 11:20 · 직항 · 비행 2시간 35분",
-    "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMTIoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTE1KABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
+    "dep": "2027-01-02",
+    "ret": "2027-01-05",
+    "price": 392200,
+    "total": 784400,
+    "airlines": "에어서울",
+    "detail": "ICN 08:10 → NRT 10:25 · 직항 · 비행 2시간 15분",
+    "link": "https://www.google.com/travel/flights/search?tfs=GiASCjIwMjctMDEtMDIoAEAHSAxqBRIDSUNOcgUSA05SVBogEgoyMDI3LTAxLTA1KABADEgTagUSA05SVHIFEgNJQ05CAgEBSAFqBBAAGAGIAQGYAQE=&hl=ko&curr=KRW"
    },
    "found": []
   },
   "오사카": {
    "searched": 29,
    "pending": 0,
-   "errors": 28,
-   "cheapest": null,
+   "errors": 27,
+   "cheapest": {
+    "dep": "2027-01-06",
+    "ret": "2027-01-09",
+    "price": 437200,
+    "total": 874400,
+    "airlines": "에어부산",
+    "detail": "ICN 09:05 → KIX 11:00 · 직항 · 비행 1시간 55분",
+    "link": "https://www.google.com/travel/flights/search?tfs=Gh4SCjIwMjctMDEtMDZAB0gMagUSA0lDTnIFEgNLSVgaHhIKMjAyNy0wMS0wOUAOSBNqBRIDS0lYcgUSA0lDTkICAQFIAWoEEAAYAYgBAZgBAQ==&hl=ko&curr=KRW"
+   },
    "found": []
   }
  }
