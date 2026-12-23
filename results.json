@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23 23:55",
+ "updated": "2026-12-24 05:41",
  "alerts": {
   "도쿄 1월": {
    "searched": 34,
    "pending": 0,
-   "errors": 34,
+   "errors": 33,
    "cheapest": null,
    "found": []
   },
