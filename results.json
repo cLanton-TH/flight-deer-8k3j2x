@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 09:33",
+ "updated": "2027-01-01 17:16",
  "alerts": {
   "도쿄 1월": {
    "searched": 28,
@@ -11,7 +11,7 @@
   "오사카": {
    "searched": 28,
    "pending": 0,
-   "errors": 28,
+   "errors": 27,
    "cheapest": null,
    "found": []
   }
